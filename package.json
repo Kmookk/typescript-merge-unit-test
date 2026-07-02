@@ -1,0 +1,28 @@
+{
+  "name": "typescript-merge-unit-test",
+  "version": "1.0.0",
+  "description": "Merge three sorted arrays with TypeScript and unit tests.",
+  "main": "",
+  "scripts": {
+    "test": "vitest run",
+    "build": "tsc",
+    "start": "tsx src/merge.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Kmookk/typescript-merge-unit-test.git"
+  },
+  "keywords": [],
+  "author": "Thitiwan Keattitat",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Kmookk/typescript-merge-unit-test/issues"
+  },
+  "homepage": "https://github.com/Kmookk/typescript-merge-unit-test#readme",
+  "devDependencies": {
+    "tsx": "^4.22.5",
+    "typescript": "^6.0.3",
+    "vitest": "^3.2.6"
+  }
+}
