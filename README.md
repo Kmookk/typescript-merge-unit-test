@@ -50,13 +50,6 @@ test/
  └── merge.test.ts
 ```
 
-## Algorithm
-
-The solution uses the merge algorithm to combine three sorted arrays without using any built-in sort function.
-
-- Time Complexity: **O(n + m + k)**
-- Space Complexity: **O(n + m + k)**
-
 ## Example
 
 Input

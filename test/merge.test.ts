@@ -21,7 +21,7 @@ describe("merge", () => {
 
         expect(result).toEqual([1, 2, 3, 5, 6, 7, 8, 9]);
             
-    })
+    });
 
     test("should merge three sorted arrays in ascending order with different number of elements with 1 duplicate collection", () => {
         const result = merge(
@@ -32,7 +32,7 @@ describe("merge", () => {
 
         expect(result).toEqual([1, 2, 5, 5, 6, 7, 8, 9]);
             
-    })
+    });
 
     test("should merge three sorted arrays in ascending order with different number of elements with all duplicate number", () => {
         const result = merge(
@@ -43,14 +43,14 @@ describe("merge", () => {
 
         expect(result).toEqual([1, 3, 5, 5, 5, 7, 8, 9]);
             
-    })
+    });
 
     test("should return empty array when all collections are empty", () => {
         const result = merge([], [], []);
 
         expect(result).toEqual([]);
 
-    })
+    });
 
 
     test("should handle an empty collection with MergeTwoArrays", () => {
